@@ -38,7 +38,7 @@
     trace.setAttribute('points', `0,110 100,110 ${x},110 ${x+12},103 ${x+24},110 ${x+50},110 ${x+64},25 ${x+78},190 ${x+92},75 ${x+106},110 1000,110`);
   }
   function start() {
-    audioReady(); if (started) return; started=true; hint.textContent='S 키를 눌러 심박 정지';
+    audioReady(); if (started) return; started=true; hint.textContent='';
     heartbeat(); beatTimer=setInterval(heartbeat, 830);
   }
   function scream() {
