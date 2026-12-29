@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ECG Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="monitor" class="monitor">
+    <header class="topbar"><span>VITAL MONITOR</span><span>ECG • LEAD II</span></header>
+    <section id="ecgPanel" class="ecg-panel">
+      <div class="readout"><span>HEART RATE</span><strong id="bpm">72</strong><small>BPM</small></div>
+      <div class="trace-wrap"><svg class="trace" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-label="심전도 파형"><polyline id="traceLine" points="0,110 100,110 120,110 135,105 150,110 180,110 195,110 205,30 220,190 235,80 250,110 310,110 1000,110"/></svg></div>
+      <div class="status"><span id="statusText">NORMAL SINUS RHYTHM</span><span>SpO₂ 98%</span><span>RESP 16</span></div>
+    </section>
+    <div id="glitch" class="glitch" aria-hidden="true"></div>
+    <div id="cracks" class="cracks" aria-hidden="true"></div>
+    <div id="ghost" class="ghost" aria-hidden="true"><img src="assets/ghost.png" alt="" onerror="this.style.display='none'"></div>
+    <div id="hint" class="hint">화면을 클릭해 시작 · S 키로 이벤트 실행</div>
+    <div id="overlay" class="overlay" aria-hidden="true"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
